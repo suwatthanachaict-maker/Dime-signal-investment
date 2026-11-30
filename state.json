@@ -4,8 +4,8 @@
   "MSFT": "SELL",
   "TSLA": "BUY",
   "AMD": "SELL",
-  "PTT.BK": "SELL",
-  "KBANK.BK": "HOLD",
-  "ADVANC.BK": "SELL",
+  "PTT.BK": "HOLD",
+  "KBANK.BK": "BUY",
+  "ADVANC.BK": "HOLD",
   "CPALL.BK": "BUY"
 }
