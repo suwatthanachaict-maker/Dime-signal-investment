@@ -1,11 +1,11 @@
 {
   "NVDA": "HOLD",
-  "AAPL": "BUY",
+  "AAPL": "HOLD",
   "MSFT": "SELL",
   "TSLA": "BUY",
-  "AMD": "SELL",
+  "AMD": "HOLD",
   "PTT.BK": "HOLD",
   "KBANK.BK": "BUY",
   "ADVANC.BK": "SELL",
-  "CPALL.BK": "BUY"
+  "CPALL.BK": "HOLD"
 }
